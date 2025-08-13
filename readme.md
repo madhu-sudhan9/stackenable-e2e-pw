@@ -1,7 +1,7 @@
-StackEnable E2E Testing (Playwright)
+###StackEnable E2E Testing (Playwright)
 This repository contains the end-to-end (E2E) testing setup for the StackEnable Angular application using Playwright. It is designed to run against multiple environments (develop/local, test, stage, UAT, prod) using environment-specific .env files loaded via dotenv, with reusable fixtures and page objects, robust selectors for Angular Reactive Forms, and reliable toast assertions for ngx-toastr.
 
-Goals
+#Goals
 Validate critical user journeys end-to-end across Chromium, Firefox, and WebKit.
 
 Run smoke/regression tests against remote environments without deploying test code.
@@ -10,14 +10,14 @@ Reuse robust, accessible selectors that auto-wait and minimize flakiness.
 
 Parameterize front-end baseURL and API base via dotenv for environment switching.
 
-Tech Stack
-Playwright Test runner and fixtures
+##Tech Stack
+ - Playwright Test runner and fixtures
 
-TypeScript
+ - TypeScript
 
-dotenv for environment management
+ - dotenv for environment management
 
-Page Object Model (POM)
+ - Page Object Model (POM)
 
 ngx-toastr-aware toast assertions
 
