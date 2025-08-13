@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "develop": "cross-env TEST_ENV=develop playwright test --headed",
+    "test": "cross-env TEST_ENV=test playwright test --headed",
+    "test:stage": "cross-env TEST_ENV=stage playwright test",
+    "test:prod": "cross-env TEST_ENV=prod playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.1",
+    "cross-env": "^10.0.0",
+    "dotenv": "^17.2.1"
+  }
+}
